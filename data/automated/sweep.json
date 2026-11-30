@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-23",
+  "as_of": "2026-11-30",
   "source": "ClinicalTrials.gov v2 API (India location query)",
   "results": [
     {
@@ -7760,12 +7760,12 @@
       "ctri_registration_number": "",
       "nct_number": "NCT04899336",
       "trial_title": "A Study of Vaccination With 9-valent Extraintestinal Pathogenic Escherichia Coli Vaccine (ExPEC9V) in the Prevention of Invasive Extraintestinal Pathogenic Escherichia Coli Disease in Adults Aged 60 Years And Older With a History of Urinary Tract Infection in the Past 2 Years",
-      "scientific_title": "Randomized, Double-blind, Placebo-controlled, Multicenter Phase 3 Study to Assess the Efficacy, Safety And Immunogenicity of Vaccination With ExPEC9V in the Prevention of Invasive Extraintestinal Pathogenic Escherichia Coli Disease in Adults Aged 60 Years And Older With a History of Urinary Tract Infection in the Past 2 Years",
+      "scientific_title": "VAC52416BAC3001: Randomized, Double-blind, Placebo-controlled, Multicenter Phase 3 Study to Assess the Efficacy, Safety And Immunogenicity of Vaccination With ExPEC9V in the Prevention of Invasive Extraintestinal Pathogenic Escherichia Coli Disease in Adu",
       "cancer_type_indication": "Invasive Extraintestinal Pathogenic Escherichia Coli Disease (IED) Prevention",
       "investigational_treatment": "ExPEC9V | VAC52416, / JNJ-78901563 | ExPEC9V will be administered as an IM injection.; Placebo | Matching placebo will be administered as an IM injection.",
       "mrna_qualification_rationale": "Missing required evidence: mRNA platform, cancer indication.",
       "trial_phase": "PHASE3",
-      "recruitment_status": "COMPLETED",
+      "recruitment_status": "TERMINATED",
       "date_of_registration": "2021-05-21",
       "study_start_date": "2021-06-30",
       "sponsor": "Janssen Research & Development, LLC",
